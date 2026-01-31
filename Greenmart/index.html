@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>GreenMart</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- HEADER / NAV -->
+  <header class="bg-white shadow">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold text-green-600">
+      🛒GreenMart
+      </a>
+
+      <!-- Search bar (mobile hidden) -->
+      <form class="hidden md:flex flex-1 mx-4">
+        <input
+          type="search"
+          placeholder="Search products..."
+          class="w-full border rounded-lg px-3 py-2 focus:outline-none"
+        />
+      </form>
+
+      <!-- Menu icons -->
+      <div class="flex items-center space-x-4">
+        <button class="md:hidden">
+          <!-- hamburger -->
+          <span class="text-2xl">☰</span>
+        </button>
+        <a href="#" class="text-lg">Sign In</a>
+        <a href="#" class="text-lg">Cart 🛒</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section
+    class="bg-cover bg-center h-64 text-white"
+    style="background-image: url('images/banner.jpg')"
+  >
+    <div class="container mx-auto h-full flex items-center">
+      <div class="space-y-4">
+        <h1 class="text-3xl md:text-5xl font-bold">
+           Fresh Grocery Delivered
+        </h1>
+        <p class="text-lg">Up to 30% Off Today</p>
+        <p class="space-y-4">
+        <a
+          href="#products"
+          class="bg-green-600 px-5 py-2 rounded-lg text-white font-semibold">
+           Shop Now 
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY GRID -->
+  <section class="container mx-auto px-4 my-8">
+    <h2 class="text-2xl font-semibold mb-4">Categories</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-white shadow rounded-lg p-4 text-center">
+        <img src="images/cat1.jpg" alt="Category" class="mx-auto mb-2" />
+        <h3 class="font-medium">Vegetables</h3>
+      </div>
+      <div class="bg-white shadow rounded-lg p-4 text-center">
+        <img src="images/cat2.png" alt="Category" class="mx-auto mb-2" />
+        <h3 class="font-medium">Fruits</h3>
+      </div>
+      <div class="bg-white shadow rounded-lg p-4 text-center">
+        <img src="images/cat3.png" alt="Category" class="mx-auto mb-2" />
+        <h3 class="font-medium">Dairy</h3>
+      </div>
+      <div class="bg-white shadow rounded-lg p-4 text-center">
+        <img src="images/cat4.png" alt="Category" class="mx-auto mb-2" />
+        <h3 class="font-medium">Snacks</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section id="products" class="container mx-auto px-4 my-8">
+    <h2 class="text-2xl font-semibold mb-4">Best Sellers</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- Product Card -->
+      <div class="bg-white shadow rounded-lg p-4">
+        <img src="images/prod1.png" alt="Product" class="w-full mb-3" />
+        <h3 class="font-medium">Organic Bananas</h3>
+        <p class="text-green-600 font-semibold mt-1">Rs.180</p>
+        <button class="w-full bg-green-600 text-white py-2 mt-3 rounded-lg">
+          Add to Cart
+        </button>
+      </div>
+      <!-- Repeat similar cards -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-gray-200 py-8">
+    <div class="container mx-auto text-center space-y-4">
+      <p>© 2026 GreeMart. All Rights Reserved.</p>
+      <div class="space-x-4">
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="#" class="hover:text-white">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
